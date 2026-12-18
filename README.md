@@ -10,7 +10,7 @@ The following prerequisites are required to use this application.  Please ensure
   - Windows:
 
     ```powershell
-    powershell -c "powershell -ex AllSigned -c "Invoke-RestMethod 'https://aka.ms/install-azd.ps1' | Invoke-Expression""
+    powershell -ex AllSigned -c "Invoke-RestMethod 'https://aka.ms/install-azd.ps1' | Invoke-Expression"
     ```
 
   - Linux/MacOS:
@@ -23,7 +23,7 @@ The following prerequisites are required to use this application.  Please ensure
 
 - [Git (2.36.1+)](https://git-scm.com/)
 
-- [Docker](https://docs.docker.com/get-docker/)
+- [Docker](https://docs.docker.com/get-docker/) (only required to run the project in a [dev container](https://code.visualstudio.com/docs/devcontainers/containers))
 
 ### Quickstart
 
@@ -35,7 +35,7 @@ Run the following commands to initialize the project, provision Azure resources,
 
 ```bash
 # Download the repo assets from GitHub and initialize azd locally
-azd init -t Azure-Samples/Deploy-ASP.NET-to-AppService
+azd init -t Azure-Samples/quickstart-deploy-aspnet-core-app-service
 
 # Login to azure
 azd auth login
